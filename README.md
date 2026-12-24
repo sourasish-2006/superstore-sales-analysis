@@ -1,4 +1,4 @@
-# Superstore Sales Analysis (Nexlevr Quest 1)
+# Superstore Sales Analysis (NexLevr Quest 1)
 
 Exploratory sales analysis of the **Sample Superstore** dataset using **Google Sheets** Pivot Tables and formulas to answer 5 core business questions.
 
